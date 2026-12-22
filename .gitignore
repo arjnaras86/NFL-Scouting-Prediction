@@ -1,0 +1,6 @@
+/data/**/*.zip
+/data/**/*.csv
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
