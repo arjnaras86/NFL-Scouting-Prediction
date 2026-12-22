@@ -4,7 +4,7 @@ This R project tests whether speed gained through a Combine slant break improves
 
 On the 19 receivers in the held-out 2025 class, adding slant speed gain raised mean absolute error from **0.171 to 0.190**. The paired 95% bootstrap interval for the change in error was **−0.004 to +0.046**. The baseline also had lower error in all four sensitivity checks. The result applies to this drill metric and this measure of rookie separation.
 
-The [editable Word report](writeup/NFL%20Big%20Data%20Bowl%20Report.docx) describes how the metric was built, shows actual drill traces, and discusses the implications for scouting.
+The [editable Word report](NFL%20Big%20Data%20Bowl%20Report.docx) describes how the metric was built, shows actual drill traces, and discusses the implications for scouting.
 
 ## Project structure
 
@@ -13,7 +13,7 @@ The [editable Word report](writeup/NFL%20Big%20Data%20Bowl%20Report.docx) descri
 | [run_analysis.R](run_analysis.R) | Base R script for cleaning, feature extraction, model fitting, validation, and plotting |
 | [data/](data/README.md) | Local competition CSVs and instructions for reproducing the data layout |
 | [results/](results/) | Generated figures, model summaries, predictions, and diagnostic tables |
-| [writeup/](writeup/) | Editable Word report |
+| [NFL Big Data Bowl Report.docx](NFL%20Big%20Data%20Bowl%20Report.docx) | Editable Word report |
 | [NFL Scouting Prediction.Rproj](NFL%20Scouting%20Prediction.Rproj) | RStudio project file |
 | [Run analysis.cmd](Run%20analysis.cmd) | Windows launcher |
 | [renv.lock](renv.lock) | Recorded R environment and renv version |
@@ -46,4 +46,3 @@ The script writes to results/ and replaces its generated files on a rerun. To re
 - [Sensitivity checks](results/sensitivity_metrics.csv) show how alternative route minimums, raw separation, and a 2024 holdout affected the comparison.
 
 A local rerun also generates attempt-level diagnostics, player-level predictions, scouting cards, and R session information.
-
